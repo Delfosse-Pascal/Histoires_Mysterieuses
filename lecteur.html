@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecteur de musique — Histoires Mystérieuses</title>
+<meta name="description" content="Lecteur audio persistant">
+<script>/* thème appliqué avant l'affichage (pas de flash) */try{if(localStorage.getItem('hm-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+<link rel="canonical" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.ico" type="image/x-icon">
+<link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+<link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="page-lecteur" data-root="" data-page="lecteur">
+<nav class="social-menu">
+  <ul>
+    <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+    <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+    <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+    <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+    <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+  </ul>
+</nav>
+<header class="site-header">
+  <div class="toolbar" role="toolbar" aria-label="Barre d'outils">
+    <a class="tb-btn tb-music" href="lecteur.html" target="lecteurHistoiresMysterieuses" data-action="music" title="Ouvrir le lecteur de musique (fenêtre indépendante)"><span class="tb-ico">♫</span><span class="tb-label">Musique</span></a>
+    <button class="tb-btn" type="button" data-action="font" title="Changer de police"><span class="tb-ico">Aa</span><span class="tb-label">Police : Calligraphie</span></button>
+    <a class="tb-btn" href="index.html" data-action="home" title="Retour à l'accueil"><span class="tb-ico">⌂</span><span class="tb-label">Accueil</span></a>
+    <button class="tb-btn" type="button" data-action="theme" title="Basculer clair / sombre"><span class="tb-ico">☀</span><span class="tb-label">Mode clair</span></button>
+  </div>
+</header>
+<main>
+  <h1 class="page-title" style="font-size:2.4rem"><span class="glitch" data-text="Lecteur">Lecteur</span></h1>
+  <p class="page-sub">Gardez cette fenêtre ouverte : la musique continue pendant votre visite</p>
+  <section class="panel player reveal" id="player" aria-label="Lecteur audio">
+    <div class="now">…</div>
+    <div class="eq" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="range-row"><span class="cur">0:00</span><input class="seek" type="range" min="0" max="1000" value="0" aria-label="Position"><span class="dur">—</span></div>
+    <div class="controls">
+      <button class="ctl" type="button" data-p="shuffle" title="Aléatoire" aria-label="Aléatoire">⤮</button>
+      <button class="ctl" type="button" data-p="prev" title="Précédent" aria-label="Précédent">⏮</button>
+      <button class="ctl big" type="button" data-p="play" title="Lecture / Pause" aria-label="Lecture / Pause">▶</button>
+      <button class="ctl" type="button" data-p="next" title="Suivant" aria-label="Suivant">⏭</button>
+      <button class="ctl" type="button" data-p="repeat" title="Répéter la piste" aria-label="Répéter">↻</button>
+    </div>
+    <div class="range-row"><span>🔈</span><input class="vol" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume"><span>🔊</span></div>
+    <ul class="playlist"></ul>
+    <p class="muted" style="font-size:12px;margin-top:14px">Aucune lecture automatique : appuyez sur ▶. Les liens de cette fenêtre s'ouvrent ailleurs pour ne pas couper le son.</p>
+  </section>
+</main>
+<script type="application/json" id="tracks">[{"name": "Musique (1)", "url": "musique/Musique%20%281%29.mp3", "size": "3,3 Mo"}, {"name": "Musique (2)", "url": "musique/Musique%20%282%29.mp3", "size": "1,7 Mo"}, {"name": "Musique (3)", "url": "musique/Musique%20%283%29.mp3", "size": "4,3 Mo"}, {"name": "Musique (4)", "url": "musique/Musique%20%284%29.mp3", "size": "10,0 Mo"}, {"name": "Musique (5)", "url": "musique/Musique%20%285%29.mp3", "size": "3,4 Mo"}, {"name": "Musique (6)", "url": "musique/Musique%20%286%29.mp3", "size": "4,9 Mo"}, {"name": "Musique (7)", "url": "musique/Musique%20%287%29.mp3", "size": "10,2 Mo"}]</script>
+<footer class="site-footer">Histoires Mystérieuses — site local hors-ligne · <a href="index.html">Accueil</a> · <a href="Mp4/index.html">Vidéos</a> · <a href="musique/index.html">Musique</a> · <a href="lecteur.html" target="lecteurHistoiresMysterieuses" data-action="music">Lecteur</a></footer>
+</body>
+</html>
